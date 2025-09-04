@@ -1,0 +1,10 @@
+# Ignore data files
+data/raw/*
+!data/raw/sample.csv
+
+# Ignore environment files
+venv/
+__pycache__/
+
+.ipynb_checkpoints/
+*.pyc
